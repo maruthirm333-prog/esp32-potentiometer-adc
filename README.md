@@ -16,5 +16,5 @@ Reads the ADC value (0–4095) from GPIO 34 every 200ms and prints it to Serial 
 | Pot ends  | 3.3V, GND |
 
 ## Part of
-[EC Simplified](https://youtube.com/@ec-simplified) — ESP32 beginner series
+[EC Simplified](https://www.youtube.com/@ECSimplifiedKannada) — ESP32 beginner series
 
